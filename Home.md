@@ -5,22 +5,14 @@ CortexVisu est une application interactive de visualisation 3D de maillages cér
 Cette page vous guide à travers son fonctionnement complet, côté utilisateur, développeur, et architecture technique.
 
 
-Sommaire
+# Sommaire du Wiki CortexVisu
 
-    [Structure générale](https://github.com/maximedieudonne/cortexvisu/wiki/Home/_edit#-structure-g%C3%A9n%C3%A9rale)
+- [01 Structure générale](https://github.com/maximedieudonne/cortexvisu/wiki/01-Structure-générale)
+- [02 Environnements nécessaires](https://github.com/maximedieudonne/cortexvisu/wiki/02-Environnements-nécessaires)
+- [03 Fonctionnement général](https://github.com/maximedieudonne/cortexvisu/wiki/03-Fonctionnement-général)
+- [04 Frontend (Three.js, Vite, NPM)](https://github.com/maximedieudonne/cortexvisu/wiki/04-Frontend-(Three.js,-Vite,-NPM))
+- [05 Backend (Python, FastAPI, uvicorn)](https://github.com/maximedieudonne/cortexvisu/wiki/05-Backend-(Python,-FastAPI,-uvicorn))
+- [06 Communication Front ↔ Back](https://github.com/maximedieudonne/cortexvisu/wiki/06-Communication-Front-↔-Back)
+- [07 Analyse morphologique](https://github.com/maximedieudonne/cortexvisu/wiki/07-Analyse-morphologique)
+- [08 Pour les développeurs](https://github.com/maximedieudonne/cortexvisu/wiki/08-Pour-les-développeurs)
 
-    [Environnements nécessaires](https://github.com/maximedieudonne/cortexvisu/wiki/Home/_edit#%EF%B8%8F-environnements-n%C3%A9cessaires)
-
-    [Fonctionnement général](https://github.com/maximedieudonne/cortexvisu/wiki/Home/_edit#-fonctionnement-g%C3%A9n%C3%A9ral)
-
-    [Frontend (Three.js, Vite, NPM)](https://github.com/maximedieudonne/cortexvisu/wiki/Home/_edit#-frontend-threejs-vite-npm)
-
-    [Backend (Python, FastAPI, uvicorn)](https://github.com/maximedieudonne/cortexvisu/wiki/Home/_edit#-backend-python-fastapi-uvicorn)
-
-    [Communication Front ↔ Back](https://github.com/maximedieudonne/cortexvisu/wiki/Home/_edit#-communication-front--back)
-
-    [Traitements disponibles (curvature...)](https://github.com/maximedieudonne/cortexvisu/wiki/Home/_edit#-traitements-disponibles-curvature)
-
-    [Pour les développeurs](https://github.com/maximedieudonne/cortexvisu/wiki/Home/_edit#-pour-les-d%C3%A9veloppeurs)
-
-    [Routine de lancement](https://github.com/maximedieudonne/cortexvisu/wiki/Home/_edit#-routine-de-lancement)
